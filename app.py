@@ -72,7 +72,7 @@ if st.button("🔍 Predict", use_container_width=True):
         time.sleep(0.01)
         progress.progress(i+1)
 
-    url = " https://pry-grievous-illusive.ngrok-free.dev/predict"
+    url = "https://pry-grievous-illusive.ngrok-free.dev/predict"
 
     response = requests.post(
         url,
