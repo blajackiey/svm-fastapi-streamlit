@@ -1,0 +1,2 @@
+repo GitHub : https://github.com/blajackiey/svm-fastapi-streamlit
+streamlit   : https://svm-fastapi-app-bckasgxfaeam7rkhh3cwra.streamlit.app/
